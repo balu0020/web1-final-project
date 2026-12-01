@@ -31,7 +31,7 @@
             </div>
         </section>
     <!-- "HOME" this section contains the main header of the website all in div blocks with a "Contact with us" button at the bottom of it -->
-        <section class="home">
+        <section class="homepage" id="home">
             <div class="main-banner-image">
                 <img src="images/images/main-banner.jpg" alt="Office Main Banner">
             </div>
@@ -46,7 +46,7 @@
             </div>
         </section>
     <!-- "ABOUT" this section goes over what the company (sample text again I know) is about with an image to accompany it -->
-        <section class="about">
+        <section class="aboutpage" id="about">
             <div class="about-us-image">
                 <img src="images/images/about-us.jpg" alt="Tennis Table About Us">
             </div>
@@ -59,7 +59,7 @@
             </div>
         </section>
     <!-- "Our Services" section containing all of the well, services that the site offers to users, also contains another header, sample text, an image and a button -->
-        <section class="our-services">
+        <section class="our-services" id="services">
             <section class="digi">
                 <div>
                     <h2>Our Services</h2>
@@ -154,7 +154,7 @@
             </section>
         </section>
     <!-- Starting a new section called "Our Team" with two sample images of people, two different headers, paragraphs and the sorts -->
-        <section class="our-team">
+        <section class="our-team" id="team">
             <div class="our-team-header">
                 <h2>Our Team</h2>
             </div>
@@ -181,6 +181,35 @@
                 <hr>
             <div class="br-text">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis dolorum facilis, in minus necessitatibus ad repellendus aut magnam. Deserunt vitae sint veniam voluptatibus illo porro repellat placeat dignissimos rerum aliquid! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero, rerum excepturi perferendis perspiciatis necessitatibus autem, dolor beatae eos vel eum, pariatur nemo doloribus illo suscipit minus iusto ducimus quis consectetur!</p>
+            </div>
+        </section>
+    <!-- this is the contact section where it is prompted for users to enter their name, email and general message using label, text area and input (took this code from my midterm) -->
+        <section class="contact-us" id="contact">
+            <div>
+                <h2>Contact Us</h2>
+                <h3>Send us a message</h3>
+            </div>
+            <div class="contact-info">
+                    <form action="index.html" method="post">
+    <!-- "Your name" section of the contact information -->
+                        <div class="your-name">
+                            <label for="fullname">Your Name</label>
+                            <input id="fullname" type="text" required>
+                        </div>
+    <!-- "Your email" section of the contact information -->
+                        <div class="your-email">
+                            <label for="email">Your Email</label>
+                            <input id="email" type="text" required>
+                        </div>
+    <!-- "Your message" section of the contact information -->
+                        <div class="your-message">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <div>
+                            <button type="reset" class="submit-button">SEND</button>
+                        </div>
+                    </form>
             </div>
         </section>
     </div>
