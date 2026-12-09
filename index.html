@@ -4,39 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web 1 Final Project - Karlo Baluyot</title>
+    <!-- <link rel="stylesheet" href="styles/styles.css"> -->
 </head>
 <body>
     <div class="wrapper">
     <!-- divided the first part of the site in a section for organization all through-out -->
         <section class="nav-search">
     <!-- div block containing the title icon and in-site navigation for other sections of the site -->
-        <header>
-            <div class="navigation">
-                    <img src="images/images/logo.png" alt="Three Star Media">
-                    <nav>
-                        <a href="#home">Home</a>
-                        <a href="#about">About Us</a>
-                        <a href="#services">Services</a>
-                        <a href="#team">Team</a>
-                        <a href="#contact">Contact</a>
-                    </nav>
-            </div>
-        </header>
-    <!-- placeholder searchbar from the google search "search bar in html" in the AI overview section, will be deleted later and replaced -->
-            <div class="searchbar">
-                <form role="search" action="/search" method="GET" class="search-form">
-                    <input type="search" name="q" placeholder="Search..." aria-label="Search site content" required />
-                <button type="submit">Search</button>
-                </form>
-            </div>
-        </section>
+            <nav>
+                <header>
+                    <article>
+                        <div class="navigation">
+                            <img src="images/images/logo.png" alt="Three Star Media">
+                                <a href="#home">Home</a>
+                                <a href="#about">About Us</a>
+                                <a href="#services">Services</a>
+                                <a href="#team">Team</a>
+                                <a href="#contact">Contact</a>
+                        </div>
+                        <div class="searchbar">
+                            <form action="index.html" method="get">
+                                <input type="text" placeholder="Search" name="search">
+                                <button type="submit">Search</button>
+                            </form>
+                        </div>
+                        <div class="banner-header">
+                            <h1>Welcome to Three Star Media</h1>
+                        </div>
+                        <div class="sample-text-one">
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti facilis assumenda commodi expedita labore tenetur ipsa repellat repellendus minima, voluptatem voluptates rerum maiores quidem reiciendis quos ut at. Impedit, ipsam!</p>
+                        </div>
+                        <div class="contact-one">
+                            <button type="reset" class="contactusus">Contact With Us</button>
+                        </div>
+                    </article>
+                </header>
+            </nav>
+        </section>            
     <!-- "HOME" this section contains the main header of the website all in div blocks with a "Contact with us" button at the bottom of it -->
         <section class="homepage" id="home">
             <div class="main-banner-image">
                 <img src="images/images/main-banner.jpg" alt="Office Main Banner">
-            </div>
-            <div class="banner-header">
-                <h1>Welcome to Three Star Media</h1>
             </div>
             <div class="sample-text-one">
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti facilis assumenda commodi expedita labore tenetur ipsa repellat repellendus minima, voluptatem voluptates rerum maiores quidem reiciendis quos ut at. Impedit, ipsam!</p>
@@ -184,7 +192,7 @@
             </div>
         </section>
     <!-- this is the contact section where it is prompted for users to enter their name, email and general message using label, text area and input (took this code from my midterm) -->
-        <section class="contact-us" id="contact">
+        <section class="contact-us-additional" id="contact">
             <div>
                 <h2>Contact Us</h2>
                 <h3>Send us a message</h3>
@@ -211,10 +219,7 @@
                         </div>
                     </form>
             </div>
-        </section>
-    <!-- this section contains all of the additional stuff such as the location and operation hours -->
-        <section class="additional">
-    <!-- started out with the hours of operation in a table -->
+    <!-- started out with the hours of operation in a table - tried to replicate what the sample website created -->
             <div class="hoo-header">
                 <h2>Hours of operation</h2>
             </div>
@@ -238,7 +243,7 @@
                     </tbody>
                 </table>
             </div>
-    <!-- algonquin college from google maps -->
+    <!-- algonquin college from google maps copy and pasted from the week 11 lesson -->
             <div class="location">
                 <h2>Location</h2>
             </div>
@@ -246,7 +251,7 @@
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d89726.36381199742!2d-75.90867560273436!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796109153741!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
         </section>
-        <!-- simple copyright in a footer element -->
+    <!-- simple copyright in a footer element, nothing too special -->
         <footer>
             <p>&copy; Copyright Three Star Media, 2020</p>
             <p>All images are taken from Unsplash</p>
