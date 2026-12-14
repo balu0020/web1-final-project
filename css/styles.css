@@ -146,3 +146,36 @@ img {
 .connect:hover {
     background-color: #ffe6ac;
 }
+
+/* ------------------------------------------------
+
+                    ABOUT US
+
+--------------------------------------------------- */
+
+.aboutpage {
+    background-color: #ffe6ac;
+    padding: 15px;
+    color: black;
+}
+
+.about-us-image img {
+    width: 100%;
+}
+
+.about-us-header {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.sample-text-two p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* ------------------------------------------------
+
+                    OUR SERVICES
+
+--------------------------------------------------- */
+
