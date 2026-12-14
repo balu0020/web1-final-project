@@ -45,3 +45,76 @@ img {
                     NAV STYLES
 
 --------------------------------------------------- */
+
+/* Creates the black background color for the navigation bar and adds padding to it as well */
+.nav-search {
+    background-color: #222;
+    padding: 15px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Shrinks the logo image to fit the mobile mock-up. */
+.navigation img {
+    width: 100%;
+    max-width: 130px;
+    margin-bottom: 15px;
+}
+
+/* All of the links in the navigation are given a hover effect mainly for later when I do the desktop version */
+.navigation a {
+    color: #c78c06;
+    padding: 12px;
+    width: 100%;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+/* This small part is used for when someone clicks on a link from the nav bar, changing color and background color */
+.navigation a:active {
+    background-color: beige;
+    color: #c78c06;
+}
+
+/* These next three are for the search bar, so it looks more accurate to the mobile mock-up. Adds an icon instead of a 'search' button */
+.searchbar form {
+    display: flex;
+    margin-top: 15px;
+}
+
+.searchbar input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
+
+/* Styles the icon for the search button, not as accurate to the mobile mock-up, but it's kinda close */
+.searchbar button {
+    background-color: #222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 10px 15px;
+}
+
+/* Copied these two from the nav links mainly for accessibility and because if some were on mobile, it would be easier to indicate that the user clicked on the search button  */
+.searchbar button:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+.searchbar button:active {
+    background-color: beige;
+    color: #c78c06;
+}
+
