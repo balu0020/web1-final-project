@@ -238,3 +238,42 @@ img {
 
 --------------------------------------------------- */
 
+.vision-content {
+    position: relative;
+    color: white;
+    background-color: #222;
+    opacity: 0.9;
+    padding-bottom: 20px;
+}
+
+/* shrinks the image to fit the mobile mock-up */
+.vis-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.vis-header {
+    padding: 15px;
+}
+
+.visionbutt {
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06;
+    padding: 25px 20px;
+    margin-left: 15px;
+    font-size: 1.25em;
+}
+
+.visionbutt:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+/* ------------------------------------------------
+
+                    OUR TEAM
+
+--------------------------------------------------- */
+
