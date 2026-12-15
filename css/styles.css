@@ -20,6 +20,14 @@ h3 {
     padding-right: 15px;
 }
 
+h4 {
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
 p {
     font-size: 14px;
     margin-left: 15px;
@@ -254,9 +262,10 @@ img {
 }
 
 .vis-header {
-    padding: 15px;
+    padding: 15px 0 0 15px;
 }
 
+/* button to "learn more", doesn't actually lead anywhere though */
 .visionbutt {
     background-color: #222;
     color: white;
@@ -274,6 +283,48 @@ img {
 /* ------------------------------------------------
 
                     OUR TEAM
+
+--------------------------------------------------- */
+
+.our-team-header {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: 600;
+    padding-left: 15px;
+}
+
+/* creates a yellowish background for the text to be placed on top of */
+.johndoe {
+    position: relative;
+    color: white;
+    background-color: #ffe6ac;
+    padding-bottom: 195px;
+}
+
+.bobrite {
+    position: relative;
+    color: white;
+    background-color: #ffe6ac;
+}
+
+.bobrite img {
+    position: relative;
+    top: -200px;
+}
+
+.johndoe-content {
+    position: relative;
+    top: -220px;
+}
+
+.bobrite-content {
+    position: relative;
+    top: -220px;
+}
+
+/* ------------------------------------------------
+
+                   CONTACT STYLES
 
 --------------------------------------------------- */
 
