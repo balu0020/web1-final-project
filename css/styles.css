@@ -9,12 +9,26 @@ body {
     background-color: white;
     font-family: "Open Sans", sans-serif;
     color: #222;
+    margin: 0 auto;
+}
+
+h3 {
+    color: black;
+    font-size: 28px;
+    font-weight: 600;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+p {
+    font-size: 14px;
+    margin-left: 15px;
+    margin-right: 15px;
 }
 
 .wrapper {
     width: 100%;
     max-width: 1200px;
-    margin: 0 auto;
 }
 
 img {
@@ -104,33 +118,27 @@ img {
 
 --------------------------------------------------- */
 
-.main-banner-image img {
-    /* position: relative; */
-    width: 100%;
-}
-
 .homepage {
-    /* position: absolute; */
+    position: absolute;
     background-color: #222;
     opacity: 0.9;
     color: white;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-image: url("images/images/main-banner.jpg");
+    background-size: cover;
+    background-position: center;
 }
 
 .banner-header {
     margin-top: 10px;
-    font-size: 1.5rem;
-    padding: 10px;
-}
-
-.homepage .sample-text-one {
-    padding: 10px;
+    font-size: 1.5em;
+    padding: 15px;
 }
 
 .homepage .connect-one {
-    padding: 10px;
-    font-size: 1.25rem;
+    padding: 15px;
+    font-size: 1.25em;
 }
 
 /* button with the "connect with us" text */
@@ -140,7 +148,7 @@ img {
     border: none;
     padding: 25px 20px;
     font-weight: 200;
-    font-size: 1.25rem;
+    font-size: 1.25em;
 }
 
 .connect:hover {
@@ -164,7 +172,7 @@ img {
 }
 
 .about-us-header {
-    font-size: 1.5rem;
+    font-size: 1.5em;
     font-weight: 600;
 }
 
@@ -176,6 +184,57 @@ img {
 /* ------------------------------------------------
 
                     OUR SERVICES
+
+--------------------------------------------------- */
+
+.our-services {
+    padding: 10px;
+}
+
+.our-services-header {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+/* adds background color to all of the services sections */
+.services-section {
+    background-color: #ffe6ac;
+    margin-bottom: 20px;
+}
+
+.our-services, .p {
+    font-size: 14px;
+    margin-left: 14px;
+}
+
+/* I added all the buttons in one section since they're all pretty much the same style wise */
+.digiplans, .markipliers, .vidprodbutt, .webdevbutt, .printbutt {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 25px 25px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    font-weight: 200;
+    font-size: 1.25em;
+}
+
+/* changes background color when cursor is hovering over the buttons */
+.digiplans:hover, .markipliers:hover, .vidprodbutt:hover, .webdevbutt:hover, .printbutt:hover {
+    background-color: #c78c06;
+    color: black;
+}
+
+/* changes background color when cursor or finger is clicking the buttons */
+.digiplans:active, .markipliers:active, .vidprodbutt:active, .webdevbutt:active, .printbutt:active {
+    background-color: beige;
+    color: #c78c06;
+}
+
+/* ------------------------------------------------
+
+                    OUR VISION
 
 --------------------------------------------------- */
 
