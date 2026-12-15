@@ -212,11 +212,6 @@ p {
     margin-bottom: 20px;
 }
 
-/* .services-section {
-    background-color: #ffe6ac;
-    margin-bottom: 20px;
-} */
-
 .our-services, .p {
     font-size: 14px;
     margin-left: 14px;
@@ -465,6 +460,7 @@ footer p {
     }
 
     .navigation {
+        display: flex;
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
@@ -482,17 +478,19 @@ footer p {
 
     .searchbar {
         margin-top: 15px;
-        align-items: right;
     }
 
 /* Home section containing the main banner image and sample text*/
 
+/* added object to fit so the image wouldn't stretch */
     .main-banner-image img {
-        height: 450px;
+        height: 500px;
+        object-fit: cover;
+        object-position: center;
     }
 
     .homepage {
-        padding: 0 0 25px;
+        top: 280px;
     }
 
     .homepage .sample-text-one {
@@ -509,14 +507,13 @@ footer p {
         padding: 30px;
     }
 
+/* brings the text to the side instead of under the image */
     .about-us-image {
         grid-row: span 2;
     }
 
     .about-us-image img {
         height: 100%;
-        min-height: 280px;
-        object-fit: cover;
     }
 
 /* our services section, when expanded to desktop, it takes the first two divs and puts them side by side, then the next three divs are also side by side */
@@ -533,16 +530,105 @@ footer p {
         margin-bottom: 0;
     }
 
-    .services-section, section:first-child {
-        grid-column: span 6;
-    }
-
-    .services-section, section:last-child {
-        grid-column: span 3;
-    }
-
+/* this part also fixes the stretched image issue as well by adding object fit and position */
     .dt-image img, .marketing-image img, .vidprod-image img, .webdev-image img, .print-image img {
-        height: 220px;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
     }
 
+    .digiplans, .markipliers, .vidprodbutt, .webdevbutt, .printbutt {
+        display: flex;
+        flex-grow: 1;
+        width: 95%;
+        flex-direction: column;
+    }
+
+/* our vision section (desktop version) */
+
+    .our-vision {
+        min-height: 350px;
+    }
+
+    .vision-content {
+        padding: 0 25px 0 50px;
+        font-size: larger;
+    }
+
+    .vis-image img {
+        height: 250px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+/* our team section, but desktop version so it's kind of (not really) different */
+
+/* puts the images and text side by side */
+    .our-team {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0;
+        padding: 30px 60px;
+    }
+
+    .our-team-header {
+        grid-column: 1 / -1;
+    }
+
+    .johndoe {
+        grid-row: span 3;
+    }
+
+    .bobrite {
+        grid-row: span 3;
+    }
+
+/* these next two are to ensure that the images don't stretch */
+    .johndoe img {
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .bobrite img {
+        height: 400px;
+        object-fit: cover;
+        object-position: center;
+        top: 75px;
+    }
+
+    .jd-header, .br-header {
+        padding: 15px;
+    }
+
+/* padding for the text and header to be aligned vertically */
+    .jd-text {
+        padding: 15px;
+    }
+    
+    .br-text {
+        padding: 15px;
+    }
+
+/* fixes the header and paragraph to be aligned with the "john doe" image on the left */
+    .johndoe-content {
+        top: -40px;
+    }
+
+
+/* Contact section with the form and hours */
+
+    .contact-us-additional {
+        padding: 30px 20px;
+    }
+
+    .contact-info form {
+        gap: 15px;
+    }
+
+/* expands and limits the footer a little bit so it doesn't go off screen */
+
+    footer {
+        padding: 25px 30px;
+    }
 }
