@@ -4,12 +4,23 @@
 
 --------------------------------------------------- */
 
-/* Starting off the css with general styles for the body, wrapper and images. */
+/* Starting off the css with general styles for the body, headers, paragraphs, a wrapper and images. */
+
 body {
     background-color: white;
     font-family: "Open Sans", sans-serif;
     color: #222;
     margin: 0 auto;
+    max-width: 1200px;
+}
+
+.wrapper {
+    width: 100%;
+}
+
+img {
+    width: 100%;
+    height: auto;
 }
 
 h3 {
@@ -32,16 +43,6 @@ p {
     font-size: 14px;
     margin-left: 15px;
     margin-right: 15px;
-}
-
-.wrapper {
-    width: 100%;
-    max-width: 1200px;
-}
-
-img {
-    width: 100%;
-    height: auto;
 }
 
 /* ------------------------------------------------
@@ -129,17 +130,17 @@ img {
 .homepage {
     position: absolute;
     background-color: #222;
-    opacity: 0.9;
+    opacity: 0.8;
     color: white;
     padding-top: 5px;
     padding-bottom: 5px;
-    background-image: url("images/images/main-banner.jpg");
-    background-size: cover;
-    background-position: center;
+    max-width: 1200px;
+    top: 440px;
 }
 
 .banner-header {
-    margin-top: 10px;
+    margin-top: -40px;
+    margin-bottom: -40px;
     font-size: 1.5em;
     padding: 15px;
 }
@@ -206,10 +207,15 @@ img {
 }
 
 /* adds background color to all of the services sections */
-.services-section {
+.digital-transformation, .marketing, .video-prod, .web-dev, .print {
     background-color: #ffe6ac;
     margin-bottom: 20px;
 }
+
+/* .services-section {
+    background-color: #ffe6ac;
+    margin-bottom: 20px;
+} */
 
 .our-services, .p {
     font-size: 14px;
@@ -249,9 +255,8 @@ img {
 .vision-content {
     position: relative;
     color: white;
-    background-color: #222;
-    opacity: 0.9;
     padding-bottom: 20px;
+    top: -250px;
 }
 
 /* shrinks the image to fit the mobile mock-up */
@@ -268,6 +273,7 @@ img {
 /* button to "learn more", doesn't actually lead anywhere though */
 .visionbutt {
     background-color: #222;
+    opacity: 0.8;
     color: white;
     border: 1px solid #c78c06;
     padding: 25px 20px;
@@ -450,3 +456,93 @@ footer p {
 
 --------------------------------------------------- */
 
+@media screen and (min-width: 760px) {
+
+/* Navigation section with the search bar as well */
+
+    .nav-search {
+        padding: 20px;
+    }
+
+    .navigation {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navigation img {
+        width: 100px;
+        margin: 0 15px 0 0;
+    }
+
+    .navigation a {
+        width: auto;
+        padding: 15px;
+    }
+
+    .searchbar {
+        margin-top: 15px;
+        align-items: right;
+    }
+
+/* Home section containing the main banner image and sample text*/
+
+    .main-banner-image img {
+        height: 450px;
+    }
+
+    .homepage {
+        padding: 0 0 25px;
+    }
+
+    .homepage .sample-text-one {
+        padding: 20px;
+    }
+
+/* About section putting the image and text side by side instead of on top of each other like the mobile mock-up */
+
+    .aboutpage {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: center;
+        padding: 30px;
+    }
+
+    .about-us-image {
+        grid-row: span 2;
+    }
+
+    .about-us-image img {
+        height: 100%;
+        min-height: 280px;
+        object-fit: cover;
+    }
+
+/* our services section, when expanded to desktop, it takes the first two divs and puts them side by side, then the next three divs are also side by side */
+
+    .services-section {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 15px;
+        padding: 30px 20px;
+    }
+
+    .services-section, section {
+        grid-column: span 3;
+        margin-bottom: 0;
+    }
+
+    .services-section, section:first-child {
+        grid-column: span 6;
+    }
+
+    .services-section, section:last-child {
+        grid-column: span 3;
+    }
+
+    .dt-image img, .marketing-image img, .vidprod-image img, .webdev-image img, .print-image img {
+        height: 220px;
+    }
+
+}
