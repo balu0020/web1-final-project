@@ -307,6 +307,7 @@ img {
     background-color: #ffe6ac;
 }
 
+/* the next three are used to position the text on top of the yellowish background */
 .bobrite img {
     position: relative;
     top: -200px;
@@ -324,7 +325,73 @@ img {
 
 /* ------------------------------------------------
 
-                   CONTACT STYLES
+            CONTACT / HOURS / MAP STYLES
 
 --------------------------------------------------- */
+
+/* ---------------- css for the contact section ---------------- */
+.contact-us-additional {
+    padding: 20px;
+}
+
+.contact-us-additional h2 {
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+
+.contact-us-additional h3 {
+    margin-bottom: 15px;
+    font-size: 1.25em;
+}
+
+/* adds some spacing to all of the form elements (full name, email and message) */
+.contact-info form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-info label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* creates some padding so the input box isn't touching the edges of the screen */
+.contact-info input {
+    width: 100%;
+    padding: 10px 0 0 0;
+    border: 1px solid #222;
+    background-color: white;
+}
+
+/* same thing for the text area, this adds padding to the text area for the message so it doesn't touch the edges */
+.contact-info textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px 0 0 0;
+    border: 1px solid #222;
+    background-color: white;
+}
+
+/* submit button styles for the next three */
+.submit-button {
+    background-color: #222;
+    color: #c78c06;
+    border: none;
+    padding: 10px 15px;
+    font-weight: 200;
+    font-size: 1.25em;
+}
+
+.submit-button:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
+.submit-button:active {
+    background-color: beige;
+    color: #c78c06;
+}
+
+/* ---------------- css for the hours section ---------------- */
 
